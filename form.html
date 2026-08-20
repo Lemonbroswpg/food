@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Form</title>
+        <link rel="stylesheet" type="text/css" href="style.css">
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width", initial-scale="1.0">
+    </head>
+    <body>
+        <h1>Form</h1>
+        <form>
+            <fieldset>
+                <legend>Personal Info</legend>
+                    <p>Gender</p>
+                    <input type="radio" name="Gender">
+                    <label for="Gender">Male</label>
+                    <br>
+                    <input type="radio" name="Gender">
+                    <label for="Gender">Female</label>
+                    <br>
+                    <input type="radio" name="Gender">
+                    <label for="Gender">Other</label>
+                    <br>
+                    <input type="radio" name="Gender">
+                    <label for="Gender">Prefer not to say</label>
+                    <br>
+                    <p>Phone number and email</p>
+                    <label for="Phone">Enter phone number:</label>
+                    <br>
+                    <textarea rows="1" placeholder="+55 (555)-555-5555"></textarea>
+                    <br>
+                    <label for="email">Enter email:</label>
+                    <br>
+                    <input type="email" name="email" placeholder="example@mailprovider.com">
+            </fieldset>
+            <br><br>
+            <fieldset>
+                <legend>Thoughts</legend>
+                <br>
+                <label for="message">Send us a message!</label>
+                <br><br>
+                <textarea rows="10" cols="30"></textarea>
+                <br><br>
+                <input type="submit" class="form">
+                <input type="reset" class="form">
+            </fieldset>
+        </form>
+        <header>
+            <button class="hamburger" onclick="toggleMenu()">&equiv;</button>
+            <nav id="menu">
+                <a href="index.html">Home</a>
+                <a href="top_ten_foods.html">Ranking</a>
+                <a href="form.html">Form</a>
+            </nav>
+        </header>
+        <script src="script.js"></script>
+    </body>
+</html>
